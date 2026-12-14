@@ -16,6 +16,11 @@
 - 🚧 I build projects, document what I learn, and share useful notes in public
 - 💡 Interested in practical tooling, writing, and making ideas easier to reuse
 
+## Work With Me / 项目合作
+
+- [Describe your project (English)](https://blog.codeglimpse.top/en/work-with-me/) · [描述你的项目（中文）](https://blog.codeglimpse.top/work-with-me/)
+- [Try the Responses event inspector (English)](https://blog.codeglimpse.top/en/tools/responses-events/) · [试用 Responses 事件检查器（中文）](https://blog.codeglimpse.top/tools/responses-events/)
+
 ## Featured Projects
 
 <a href="https://github.com/ZOOT-Plus/ZootPlusBackend">
