@@ -18,12 +18,8 @@
 
 ## Featured Projects
 
-<a href="https://github.com/ZOOT-Plus/ZootPlusBackend">
-  <img align="center" src="https://github-readme-stats.shion.dev/api/pin/?username=ZOOT-Plus&repo=ZootPlusBackend&theme=transparent&hide_border=true&show_owner=true&description_lines_count=2" />
-</a>
-<a href="https://github.com/CodeGlimpse/CodeGlimpse.github.io">
-  <img align="center" src="https://github-readme-stats.shion.dev/api/pin/?username=CodeGlimpse&repo=CodeGlimpse.github.io&theme=transparent&hide_border=true&description_lines_count=2" />
-</a>
+- [ZootPlusBackend](https://github.com/ZOOT-Plus/ZootPlusBackend)
+- [CodeGlimpse.github.io](https://github.com/CodeGlimpse/CodeGlimpse.github.io): my personal site, notes, and browser tools.
 
 ## GitHub Snapshot
 
