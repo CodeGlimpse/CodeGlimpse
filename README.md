@@ -16,14 +16,15 @@
 - 🚧 I build projects, document what I learn, and share useful notes in public
 - 💡 Interested in practical tooling, writing, and making ideas easier to reuse
 
+## Work With Me / 项目合作
+
+- [Describe your project (English)](https://blog.codeglimpse.top/en/work-with-me/) · [描述你的项目（中文）](https://blog.codeglimpse.top/work-with-me/)
+- [Try the Responses event inspector (English)](https://blog.codeglimpse.top/en/tools/responses-events/) · [试用 Responses 事件检查器（中文）](https://blog.codeglimpse.top/tools/responses-events/)
+
 ## Featured Projects
 
-<a href="https://github.com/ZOOT-Plus/ZootPlusBackend">
-  <img align="center" src="https://github-readme-stats.shion.dev/api/pin/?username=ZOOT-Plus&repo=ZootPlusBackend&theme=transparent&hide_border=true&show_owner=true&description_lines_count=2" />
-</a>
-<a href="https://github.com/CodeGlimpse/CodeGlimpse.github.io">
-  <img align="center" src="https://github-readme-stats.shion.dev/api/pin/?username=CodeGlimpse&repo=CodeGlimpse.github.io&theme=transparent&hide_border=true&description_lines_count=2" />
-</a>
+- [ZootPlusBackend](https://github.com/ZOOT-Plus/ZootPlusBackend)
+- [CodeGlimpse.github.io](https://github.com/CodeGlimpse/CodeGlimpse.github.io): my personal site, notes, and browser tools.
 
 ## GitHub Snapshot
 
