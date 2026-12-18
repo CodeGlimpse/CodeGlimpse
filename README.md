@@ -18,6 +18,8 @@
 
 ## Featured Projects
 
+- [cn-stock-mcp](https://github.com/CodeGlimpse/cn-stock-mcp): an open-source MCP server for Chinese market data. [Installation and setup guide (中文)](https://github.com/CodeGlimpse/cn-stock-mcp/blob/main/docs/START_HERE.md).
+
 <a href="https://github.com/ZOOT-Plus/ZootPlusBackend">
   <img align="center" src="https://github-readme-stats.shion.dev/api/pin/?username=ZOOT-Plus&repo=ZootPlusBackend&theme=transparent&hide_border=true&show_owner=true&description_lines_count=2" />
 </a>
